@@ -29,7 +29,8 @@ app.use(
     },
   }),
 );
-app.use(cors({ origin: process.env.CLIENT_ORIGIN || true }));
+// Em produção, site e API ficam no mesmo endereço: outros sites só entram se estiverem em CLIENT_ORIGIN.
+app.use(cors({ origin: process.env.CLIENT_ORIGIN || (isProd ? false : /^http:\/\/localhost:\d+$/) }));
 app.use(express.json({ limit: '10kb' }));
 
 app.get('/api/saude', (_req, res) => res.json({ ok: true, servico: 'forja-api' }));
