@@ -319,7 +319,7 @@
     padding-block: 96px;
   }
   .footer-grid {
-    grid-template-columns: 1.4fr 1fr 1.2fr;
+    grid-template-columns: minmax(0,1.4fr) minmax(0,1fr) minmax(0,1.2fr);
   }
   .footer-bottom {
     flex-direction: row;
