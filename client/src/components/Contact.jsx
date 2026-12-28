@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { FaLocationDot, FaClock, FaPhone, FaEnvelope, FaInstagram, FaWhatsapp, FaCircleCheck, FaCircleExclamation } from 'react-icons/fa6';
 import SectionTitle from './SectionTitle.jsx';
 import Reveal from './Reveal.jsx';
-import { academia, objetivos, whatsappLink } from '../data/content.js';
+import { DEMONSTRACAO, academia, objetivos, whatsappLink } from '../data/content.js';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const vazio = { nome: '', email: '', telefone: '', objetivo: '', mensagem: '' };
@@ -58,6 +58,11 @@ export default function Contact() {
     setErrors(found);
     if (Object.keys(found).length) {
       document.getElementById(Object.keys(found)[0])?.focus();
+      return;
+    }
+    if (DEMONSTRACAO) {
+      setStatus({ type: 'success', message: 'Demonstração: os campos estão certos, mas nada foi enviado. No site de verdade, a mensagem chega à academia.' });
+      setValues(vazio);
       return;
     }
     setStatus({ type: 'loading', message: '' });

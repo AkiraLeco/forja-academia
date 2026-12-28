@@ -45,7 +45,7 @@ export default function Plans() {
             </Reveal>
           ))}
         </div>
-        <p className="demo-note center">*Valores fictícios, apenas demonstrativos, editáveis em <code>src/data/content.js</code>.</p>
+        <p className="demo-note center">*Valores fictícios, apenas demonstrativos.</p>
       </div>
     </section>
   );

@@ -2,11 +2,14 @@
 export const unsplash = (id, w = 800) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&q=75&w=${w}`;
 
+// true: o formulário confere os campos, mas não envia nada. Para um cliente, troque por false e ligue o servidor.
+export const DEMONSTRACAO = true;
+
 export const academia = {
   nome: 'FORJA',
-  telefone: '(11) 4002-8922',
-  telefoneLink: 'tel:+551140028922',
-  whatsapp: '5511999999999', // somente dígitos, com DDI+DDD
+  telefone: '(11) 0000-0000',
+  telefoneLink: 'tel:+551100000000',
+  whatsapp: '', // somente dígitos, com DDI+DDD. Vazio: o WhatsApp abre com o texto e a pessoa escolhe o contato
   email: 'contato@forjaacademia.example',
   instagram: 'https://www.instagram.com/',
   instagramUser: '@forjaacademia',
