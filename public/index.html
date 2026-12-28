@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FORJA: academia em Santo André, monte o seu plano</title>
+  <meta name="description" content="Escolha as modalidades, veja a mensalidade na hora e marque uma aula grátis. Demonstração com academia fictícia.">
+  <meta name="theme-color" content="#2541d6">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="FORJA: monte o seu plano na barra">
+  <meta property="og:description" content="Escolha as modalidades e veja a mensalidade na hora. Academia fictícia, feita como demonstração.">
+  <link rel="icon" href="img/icone.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <p class="aviso">Demonstração com academia fictícia</p>
+  <main>
+    <section class="abertura">
+      <header class="topo"><a class="marca" href="#inicio">FORJA</a><a href="#horarios">Horários</a></header>
+      <div class="chamada" id="inicio">
+        <h1>Monte a barra, veja a mensalidade</h1>
+        <p>Cada anilha é uma modalidade. Coloque só o que você vai treinar.</p>
+      </div>
+      <div class="barra" id="barra" aria-hidden="true"><div class="anilhas" id="anilhas"></div></div>
+      <div class="escolha">
+        <div class="opcoes" id="opcoes" role="group" aria-label="Modalidades do plano"></div>
+        <div class="fecho">
+          <p class="total" aria-live="polite"><strong id="total"></strong> <span id="totalNota"></span></p>
+          <button class="botao" type="button" id="comecar">Começar com esse plano</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloco grade" id="horarios">
+      <div class="lado">
+        <h2>Horários da semana</h2>
+        <p>A primeira aula é grátis. Toque em uma para levar o horário na sua mensagem.</p>
+      </div>
+      <div>
+        <div class="dias" id="dias" role="group" aria-label="Dia da semana"></div>
+        <p class="aberto" id="aberto"></p>
+        <ul class="aulas" id="aulas"></ul>
+      </div>
+    </section>
+
+    <section class="bloco primeiro">
+      <h2>No primeiro dia</h2>
+      <dl>
+        <div><dt>Traga</dt><dd>Tênis limpo, toalha e garrafa. Para muay thai, a luva é emprestada na aula grátis.</dd></div>
+        <div><dt>Chegue</dt><dd>15 minutos antes. Um professor pergunta seu objetivo e se você tem alguma lesão.</dd></div>
+        <div><dt>Saia</dt><dd>Com o treino da semana montado e o dia da próxima aula marcado.</dd></div>
+      </dl>
+    </section>
+
+    <section class="bloco duvidas">
+      <h2>Antes de começar</h2>
+      <div>
+        <details><summary>Tem taxa de matrícula?</summary><p>Não. Você paga só a mensalidade que aparece na barra.</p></details>
+        <details><summary>Posso mudar o plano depois?</summary><p>Pode. Avise até o dia 25, e o valor novo vale no mês seguinte.</p></details>
+        <details><summary>Tem fidelidade?</summary><p>Não. O plano é mensal. Para cancelar, avise com 30 dias.</p></details>
+        <details><summary>Nunca treinei. Por onde começo?</summary><p>Pela musculação com funcional, duas ou três vezes por semana. O professor acompanha as primeiras semanas de perto.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p class="marca">FORJA</p>
+    <p>Segunda a quinta, das 6h às 22h. Sexta, até as 21h.<br>Sábado, das 8h às 16h. Domingo, das 8h às 13h.</p>
+    <p>Santo André, SP. O endereço e o mapa entram aqui.</p>
+    <p>Preços, horários e regras inventados para a demonstração.</p>
+  </footer>
+
+  <dialog id="janela" aria-labelledby="janelaTitulo">
+    <form method="dialog">
+      <h2 id="janelaTitulo">Sua mensagem</h2>
+      <label for="nome">Seu nome</label>
+      <input id="nome" name="nome" type="text" autocomplete="name" maxlength="60">
+      <p class="erro" id="erro" role="alert"></p>
+      <pre id="texto"></pre>
+      <button class="botao" type="button" id="enviar">Enviar pelo WhatsApp</button>
+      <p class="nota" id="nota" role="status"></p>
+      <button class="fechar" type="submit" formnovalidate>Voltar ao plano</button>
+    </form>
+  </dialog>
+  <script type="module" src="js/site.js"></script>
+</body>
+</html>

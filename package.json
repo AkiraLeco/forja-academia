@@ -1,15 +1,8 @@
 {
-  "name": "forja-academia-site",
-  "version": "1.0.0",
+  "name": "forja-academia",
+  "version": "2.0.0",
   "private": true,
-  "description": "Site institucional da FORJA Academia (projeto demonstrativo)",
-  "workspaces": ["client", "server"],
-  "scripts": {
-    "dev": "concurrently -n server,client -c red,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
-    "build": "npm run build -w client",
-    "start": "npm run start -w server"
-  },
-  "devDependencies": {
-    "concurrently": "^9.0.0"
-  }
+  "type": "module",
+  "description": "Site de academia com plano montado na tela e mensagem pronta para o WhatsApp. Estático, sem dependências.",
+  "scripts": { "dev": "npx --yes serve public", "test": "node --test" }
 }
