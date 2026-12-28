@@ -28,6 +28,7 @@ export default function App() {
     <>
       <a href="#conteudo" className="skip-link">Pular para o conteúdo</a>
       <ScrollManager />
+      <p className="aviso">Demonstração: academia fictícia, fotos de banco de imagens. Não recebe matrículas.</p>
       <Header />
       <main id="conteudo">
         <Routes>

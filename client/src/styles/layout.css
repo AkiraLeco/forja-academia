@@ -47,7 +47,7 @@
 }
 .btn-sm {
   padding: 11px 20px;
-  font-size: 0.78rem;
+  font-size: 0.8125rem;
 }
 .btn-block {
   width: 100%;
@@ -187,7 +187,7 @@
   top: var(--header-h);
   left: 0;
   right: 0;
-  height: calc(100dvh - var(--header-h));
+  height: calc(100dvh - var(--header-h) - 38px);
   background: rgba(16, 16, 16, 0.97);
   padding: 24px 20px 40px;
   display: flex;
@@ -341,5 +341,49 @@
   }
   .section {
     padding-block: 120px;
+  }
+}
+
+/* ---------- Aviso no topo, como nos outros exemplos ---------- */
+.aviso {
+  margin: 0;
+  padding: 8px 20px;
+  background: #2a1114;
+  color: #f4eeee;
+  font-size: 0.875rem;
+  line-height: 1.35;
+  text-align: center;
+}
+.header {
+  position: sticky;
+  top: 0;
+  margin-bottom: calc(var(--header-h) * -1 - 1px);
+}
+.logo-text small {
+  font-size: 0.6875rem;
+  letter-spacing: 0.22em;
+}
+.nav-desktop a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.footer li a,
+.footer-bottom a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+}
+.footer li {
+  margin-bottom: 2px;
+}
+.autor {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (min-width: 768px) {
+  .footer-bottom {
+    align-items: center;
   }
 }

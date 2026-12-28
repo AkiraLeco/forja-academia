@@ -46,7 +46,8 @@ export default function Footer() {
       </div>
 
       <div className="container footer-bottom">
-        <p>© {new Date().getFullYear()} FORJA Academia. Todos os direitos reservados. Projeto demonstrativo.</p>
+        <p>© {new Date().getFullYear()} FORJA Academia. Academia fictícia: nomes, preços e contatos são inventados.</p>
+        <p>Site criado por <a className="autor" href="https://leandroakira.netlify.app">Leandro Akira</a></p>
         <Link to="/privacidade">Política de privacidade</Link>
       </div>
     </footer>
