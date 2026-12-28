@@ -47,7 +47,7 @@ export default function About() {
             <Stat key={s.rotulo} {...s} />
           ))}
         </Reveal>
-        <p className="demo-note">*Indicadores demonstrativos, editáveis em <code>src/data/content.js</code>.</p>
+        <p className="demo-note">*Indicadores demonstrativos.</p>
       </div>
     </section>
   );

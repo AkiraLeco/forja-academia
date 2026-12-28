@@ -1,5 +1,7 @@
 # FORJA Academia – Site institucional
 
+**No ar:** https://forja-academia-beta.vercel.app
+
 Site institucional/landing page de alta conversão para uma academia fictícia (projeto de portfólio).
 
 **Stack:** Node.js · React 18 · Vite · Express · Framer Motion · React Router · React Icons · CSS3
